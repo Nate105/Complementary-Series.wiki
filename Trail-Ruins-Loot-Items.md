@@ -1,4 +1,4 @@
-Trail Ruins now yield the following items from preforming Archeology in them:
+Trail Ruins now yield the following items from performing Archeology in them:
 ### Fragments
 - ![Ancient Adhesive](https://github.com/user-attachments/assets/137b4fee-7c6d-437f-be96-584e8d0ba59f) Ancient Adhesive
 - ![Bundled Lumber](https://github.com/user-attachments/assets/1ab185d7-a015-4373-8f95-6503a7dbb2c7) Bundled Lumber
