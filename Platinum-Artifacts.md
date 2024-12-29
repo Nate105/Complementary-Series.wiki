@@ -1,6 +1,6 @@
 Platinum Artifacts are a new set of Artifacts made from Platinum Chunks, Leather Scraps, Bundled Lumber, and Ancient Adhesive. Their main theme is being stronger through wear and tear rather than when brand new.
 # Obtaining
-The Platinum Set's recipes are all unlocked upon obtaining a Platinum Chunk. You can simply craft all the pieces from the aforementioned Fragments, which are all obtained from Trail Ruins Archeology.
+The Platinum Artifacts' recipes are all unlocked upon obtaining a Platinum Chunk. You can simply craft all the pieces from the aforementioned Fragments, which are all obtained from Trail Ruins Archeology.
 # Artifacts
 There are 9 Artifacts which are part of this Artifact set.
 - ![Platinum Helmet](https://github.com/user-attachments/assets/9bdc08b0-38f5-469c-a65a-c14ee285644c) Platinum Helmet
