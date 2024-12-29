@@ -1,4 +1,4 @@
-Desert Temples now yield the following items from preforming Archeology in them:
+Desert Temples now yield the following items from performing Archeology in them:
 ### Fragments
 - ![Electrum Ingot](https://github.com/user-attachments/assets/00712e32-7e66-4d8e-bac6-c3de0f486f33) Electrum Ingots
 - ![Fulgurite Fragment](https://github.com/user-attachments/assets/65347e0a-14d1-458f-8db2-8dc713a3276b) Fulgurite Fragments
