@@ -1,0 +1,1 @@
+In light of removing so many Junk items from Archeology loot tables, Pottery Sherds are now less frequently found but can be duplicated easily. You simply need two Bricks and the Pottery Sherd you want to duplicate. Once putting said items on a Crafting space, you'll receive two of the desired Sherd.
