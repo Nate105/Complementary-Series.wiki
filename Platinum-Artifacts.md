@@ -2,7 +2,7 @@ Platinum Artifacts are a new set of Artifacts made from Platinum Chunks, Leather
 # Obtaining
 The Platinum Artifacts' recipes are all unlocked upon obtaining a Platinum Chunk. You can simply craft all the pieces from the aforementioned Fragments, which are all obtained from Trail Ruins Archeology.
 # Artifacts
-There are 9 Artifacts which are part of this Artifact set.
+There are 9 Artifacts which are part of this Artifact set. All of these abilities have the **Breaking Point** property.
 - ![Platinum Helmet](https://github.com/user-attachments/assets/9bdc08b0-38f5-469c-a65a-c14ee285644c) Platinum Helmet
 - ![Platinum Chestplate](https://github.com/user-attachments/assets/c2e4dd94-260c-4c15-a111-133175e6dcc8) Platinum Chestplate
 - ![Platinum Leggings](https://github.com/user-attachments/assets/b7db7ec1-f80b-409b-8cc5-774adb698d4b) Platinum Leggings
@@ -15,7 +15,7 @@ There are 9 Artifacts which are part of this Artifact set.
 ## General Stats
 - Durability: 512 Durability Points on average, or 2x as much as Iron
 - Enchantability: 5 Enchantability, equal to that of Stone
-- Special Properties: Inflammable, **Breaking Point**
+- Special Properties: Inflammable
 ### Tools
 - Mining Speed: +12 Mining Speed, equal to that of Gold
 - Attack Strength: +10 Attack Damage for the sword, 2 more than Netherite
