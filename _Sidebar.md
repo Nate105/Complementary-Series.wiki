@@ -7,6 +7,6 @@
 ### Trail Ruins
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Trail-Ruins-Loot-Items)
 - [Platinum Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Platinum-Artifacts)
-- [Breaking Point](https://github.com/Nate105/Complementary-Series/wiki/Breaking-Point)
+  - [Breaking Point](https://github.com/Nate105/Complementary-Series/wiki/Breaking-Point)
 ### Desert Temples
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Desert-Temple-Loot-Items)
