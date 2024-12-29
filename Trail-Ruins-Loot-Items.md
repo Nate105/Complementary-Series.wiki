@@ -2,7 +2,7 @@ Trail Ruins now yield the following items from preforming Archeology in them:
 ### Fragments
 - ![Ancient Adhesive](https://github.com/user-attachments/assets/137b4fee-7c6d-437f-be96-584e8d0ba59f) Ancient Adhesive
 - ![Bundled Lumber](https://github.com/user-attachments/assets/1ab185d7-a015-4373-8f95-6503a7dbb2c7) Bundled Lumber
-- ![Leather Scraps](https://github.com/user-attachments/assets/10705507-1f42-43f9-9b57-068510b32cd7) Leather Scraps
+- ![Leather Scrap](https://github.com/user-attachments/assets/10705507-1f42-43f9-9b57-068510b32cd7) Leather Scraps
 - ![Platinum Chunk](https://github.com/user-attachments/assets/2be83009-d290-440c-a993-1fd88afc4294) Platinum Chunks
 ### Sherds
 - ![Burn Pottery Sherd](https://github.com/user-attachments/assets/c6d37610-fa5c-4683-9197-bea6caceea41) Burn Pottery Sherds
