@@ -1,4 +1,5 @@
 Breaking Point is an ability which all Platinum Artifacts have.
+## Mechanics
 ### Tools
 Upon reaching 1/4 of their Durability, Platinum Tools will change into a "breaking" state. In this state, their texture changes to a more broken one and they boast **double their normal stats**. This means that Platinum Swords now deal +20 Attack Damage and Platinum Pickaxes now have +24 Mining Speed.
 ### Armor
