@@ -3,7 +3,7 @@
 ## Antiquity
 - [Overview](https://github.com/Nate105/Complementary-Series/wiki/Antiquity-%E2%80%90-Overview)
 ### General
-[Pottery Sherd Duplication](https://github.com/Nate105/Complementary-Series/wiki/Pottery-Sherd-Duplication)
+- [Pottery Sherd Duplication](https://github.com/Nate105/Complementary-Series/wiki/Pottery-Sherd-Duplication)
 ### Trail Ruins
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Trail-Ruins-Archeology)
 - [Platinum Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Platinum-Artifacts)
