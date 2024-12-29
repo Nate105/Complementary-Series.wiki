@@ -15,3 +15,4 @@
 - [Fulgurite Farming](https://github.com/Nate105/Complementary-Series/wiki/Fulgurite-Farming)
 ### Ancient Cities
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Ancient-City-Loot-Items)
+- [Echo Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Echo-Artifacts)
