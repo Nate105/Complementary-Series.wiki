@@ -10,3 +10,5 @@
   - [Breaking Point](https://github.com/Nate105/Complementary-Series/wiki/Breaking-Point)
 ### Desert Temples
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Desert-Temple-Loot-Items)
+- [Charged Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Charged-Artifacts)
+  - [Chargeability](https://github.com/Nate105/Complementary-Series/wiki/Chargeability)
