@@ -13,16 +13,16 @@ There are 9 Artifacts which are part of this Artifact set. All of these artifact
 - ![Platinum Shovel](https://github.com/user-attachments/assets/08543a90-08d2-4663-9807-52ca1d6c4a26) Platinum Shovel
 - ![Platinum Hoe](https://github.com/user-attachments/assets/d90990e8-4811-4aff-b19c-b1bdcb4fbf8c) Platinum Hoe
 ## General Stats
-- Durability: 512 Durability Points on average, or 2x as much as Iron
-- Enchantability: 5 Enchantability, equal to that of Stone
+- Durability: 512 on average, or 2x as much as Iron
+- Enchantability: 5, equal to that of Stone
 - Special Properties: Inflammable
 ### Tools
-- Mining Speed: +12 Mining Speed, equal to that of Gold
-- Attack Strength: +10 Attack Damage for the sword, 2 more than Netherite
+- Mining Speed: +12, equal to that of Gold
+- Attack Strength: +10 for the sword, 2 more than Netherite
 ### Armor
-- Armor Points: +20 Armor Points in total, equal to Diamond and Netherite
-- Armor Toughness: +0 Armor Toughness, equal to Iron
+- Armor Points: +20 in total, equal to Diamond and Netherite
+- Armor Toughness: +0, equal to Iron and below
 ### Blocks
-- Hardness: 25 Hardness
-- Blast Resistance: 1200 Resistance
+- Hardness: 25
+- Blast Resistance: 1200
 - Flammability: Inflammable
