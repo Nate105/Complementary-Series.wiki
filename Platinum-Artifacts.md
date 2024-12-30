@@ -1,4 +1,6 @@
 Platinum Artifacts are a set of Artifacts made primarily from Platinum Chunks. Platinum's main theme is being stronger when almost broken, this attribute being known as [**Breaking Point**](https://github.com/Nate105/Complementary-Series/wiki/Breaking-Point).
+# Obtaining
+Platinum Artifacts can be crafted from Platinum Chunks, Leather Scraps, Bundled Lumber, and Ancient Adhesive.
 # Artifacts
 There are 9 Artifacts which are part of this Artifact set. All of these artifacts have the Breaking Point property.
 - ![Platinum Helmet](https://github.com/user-attachments/assets/9bdc08b0-38f5-469c-a65a-c14ee285644c) Platinum Helmet
