@@ -1,6 +1,6 @@
 Charged Artifacts are a new set of Artifacts made from Electrum Ingots, Fulgurite Fragments, and Ancient Adhesive. Their main theme is lightning.
 # Obtaining
-The Charged Artifacts' recipes are unlocked by obtaining Electrum Ingots and Blocks of Fulgurite. You can simply craft all the pieces from the aforementioned Fragments, which are all obtained from Desert Temple Archeology.
+Charged Artifacts can be crafted from Electrum Ingots, Blocks of Fulgurite, and Ancient Adhesive.
 # Artifacts
 There are 3 Artifacts which are part of this Artifact set. All of these artifacts have the [**Chargeability**](https://github.com/Nate105/Complementary-Series/wiki/Chargeability) property except for the Charger.
 - ![Charger](https://github.com/user-attachments/assets/5ccd9ecb-be0c-4938-a991-fbcb06d69dfd) Chargers
