@@ -2,7 +2,7 @@ Platinum Artifacts are a set of Artifacts made primarily from Platinum Chunks. P
 # Obtaining
 Platinum Artifacts can be crafted from Platinum Chunks, Leather Scraps, Bundled Lumber, and Ancient Adhesive.
 # Artifacts
-There are 9 Artifacts which are part of this Artifact set. All of these artifacts have the Breaking Point property.
+There are 9 Artifacts which are part of this Artifact set. All of these artifacts have the Breaking Point attribute.
 - ![Platinum Helmet](https://github.com/user-attachments/assets/9bdc08b0-38f5-469c-a65a-c14ee285644c) Platinum Helmet
 - ![Platinum Chestplate](https://github.com/user-attachments/assets/c2e4dd94-260c-4c15-a111-133175e6dcc8) Platinum Chestplate
 - ![Platinum Leggings](https://github.com/user-attachments/assets/b7db7ec1-f80b-409b-8cc5-774adb698d4b) Platinum Leggings
