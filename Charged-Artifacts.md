@@ -14,6 +14,8 @@ To set up a charger, one must place a Lightning Rod on top of the Charger. When 
 > You *can* use artificial Lightning from a Charged Ring to charge a Charger, but the method requires some calculations and may instead take down the Lightning Rod.
 
 As a secondary use, destroying a Charger with any level of charge will cause it to release an explosion. Each level of charge is worth two levels of explosion power. This means a fully charged Charger will cause an explosion with a power of 6, almost two times that of a Block of TNT. Keep in mind that Chargers do not chain-explode, unlike TNTs.
+
+If you want to save up Charge, it may be useful to know that charge can travel to adjacent Chargers below the charged Charger. That way, the topmost Charger can collect charge while the lower ones keep it.
 ## Charged Rings
 Charged Rings are items which can be used to summon an explosive Lightning Bolt in whichever direction the player looks.
 
