@@ -8,6 +8,6 @@ For increased efficiency, it is important to know that Sand or Red Sand around t
 
 For even higher efficiency, it is advisable to first use your first couple of Fulgurite Fragments to craft yourself a Charged Pendant and then to craft a bundle of Lightning Rods. That way, you can force Thunderstorms with the Pendant and then redirect Lightning to your desired Blocks of Fulgurite.
 
-For maximum efficiency, you can use a Channeling trident to strike the Lightning Rods by force. This method, along with all of the aforementioned methods combined as well as with a quick Pickaxe will yield enough Fulgurite Fragments in 10 minutes for you and all of your friends. You can gather as Fulgurite to your heart's content, and use it to either build or make more artifacts!
+For maximum efficiency, you can use a Channeling trident to strike the Lightning Rods by force. This method, along with all of the aforementioned methods combined as well as with a quick Pickaxe will yield enough Fulgurite Fragments in 10 minutes for you and all of your friends. You can gather as much Fulgurite as you want to your heart's content, and use it to either build or make more artifacts!
 > [!WARNING]
-> Keep in mind that Lightning Rods are consumed upon generating Fulgurite Formation.
+> Keep in mind that Lightning Rods which are placed above the root of a Fulgurite Formation are consumed when the Formation begins to generate.
