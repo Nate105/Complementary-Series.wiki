@@ -16,3 +16,4 @@
 ### Ancient Cities
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Ancient-City-Loot-Items)
 - [Echo Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Echo-Artifacts)
+  - [Souls](https://github.com/Nate105/Complementary-Series/wiki/Souls)
