@@ -1,6 +1,7 @@
 Trail Ruins now yield the following items from performing Archeology in them:
 ### Fragments
 - ![Ancient Adhesive](https://github.com/user-attachments/assets/137b4fee-7c6d-437f-be96-584e8d0ba59f) Ancient Adhesive
+- ![Platinum Chunk](https://github.com/user-attachments/assets/2be83009-d290-440c-a993-1fd88afc4294) Platinum Chunks
 - ![Bundled Lumber](https://github.com/user-attachments/assets/1ab185d7-a015-4373-8f95-6503a7dbb2c7) Bundled Lumber
 - ![Leather Scrap](https://github.com/user-attachments/assets/10705507-1f42-43f9-9b57-068510b32cd7) Leather Scraps
 ### Sherds
