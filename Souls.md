@@ -9,4 +9,4 @@ This means that you will always get at least one soul per killed entity, and eve
 
 If a mob grants you a soul, it will emit a soul particle and whisper on-death.
 
-To check how many souls you have, you must hold an Echo Artifact
+To check how many souls you have, you must hold an Echo Artifact in your mainhand. The amount of souls you have will the display in your Actionbar.
