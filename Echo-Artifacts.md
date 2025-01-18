@@ -11,8 +11,10 @@ There are 6 Artifacts which are part of this Artifact set. All of these artifact
 - ![Echo Repository](https://github.com/user-attachments/assets/c5d51787-c75d-4968-9fde-0584e78b1a04) Echo Repositories
 ## Echo Swords
 Echo Swords are a weapon which allows the player to harvest souls at maximum efficiency.
-
+### Usage
 Echo Swords have 1536 Durability Points, +8 Attack Strength, and 20 Enchantability Points, one of the highest values in the game. Not only that, but Echo Swords are the only weapon item with the ability to harvest souls of slain entities. Souls are necessary to use almost all of the other artifacts.
+### Obtaining
+Echo Swords can be crafted out of two Echo Shards, a Sturdy Stick, and two Tattered Fabrics.
 ## Bottles o' Vitality
 Bottles o' Vitality are items which allow the player to fully restore their health in exchange for souls.
 ### Usage
@@ -22,8 +24,7 @@ Bottles o' Vitality require 2 Echo Shards and 3 Tinted Glass to be crafted.
 ## Warp Flares
 Warp Flares are items which allow the player to teleport back to their designated spawn point.
 ### Usage
-Warp Flares require 50 souls to be used. If the player does not have enough souls, the flare simply won't be used. Upon being successfully used, the player will be teleported back to their spawn point, where a firework-like flare will be set off to mark their return. If the player lacks a spawn point, they'll be taken to the world spawn instead. Keep in mind that Warp Flares take 6.4 seconds to use, 4x more than it takes to eat food items.
-
+Warp Flares require 50 souls to be used. If the player does not have enough souls, the flare will fail to be used. Upon being successfully used, the player will be teleported back to their spawn point, where a firework-like flare will be set off to mark their return. If the player lacks a spawn point, they'll be taken to the world spawn instead. Keep in mind that Warp Flares take 6.4 seconds to use, 4x more than it takes to eat food items.
 > [!NOTE] 
 > Warp Flares are cross-dimensional, meaning they will always teleport you back to your spawn, disregarding if you're in a separate dimension from it.
 ### Obtaining
