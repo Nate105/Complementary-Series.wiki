@@ -13,10 +13,10 @@
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Ruined-Fort-Loot-Items)
 ### Desert Temples
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Desert-Temple-Loot-Items)
-- [Electrum Refining](https://github.com/Nate105/Complementary-Series/wiki/Electrum-Refining)
-- [Fulgurite Farming](https://github.com/Nate105/Complementary-Series/wiki/Fulgurite-Farming)
 - [Charged Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Charged-Artifacts)
   - [Chargeability](https://github.com/Nate105/Complementary-Series/wiki/Chargeability)
+- [Electrum Refining](https://github.com/Nate105/Complementary-Series/wiki/Electrum-Refining)
+- [Fulgurite Farming](https://github.com/Nate105/Complementary-Series/wiki/Fulgurite-Farming)
 ### Ancient Cities
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Ancient-City-Loot-Items)
 - [Echo Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Echo-Artifacts)
