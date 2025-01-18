@@ -1,6 +1,6 @@
 Echo Artifacts are a new set of Artifacts made from Echo Shards and Tattered Fabric. Their main theme revolves around souls.
 # Obtaining
-The Charged Artifacts' recipes are unlocked by obtaining Echo Shards. You can simply craft all the pieces from the aforementioned Fragments, which are all obtained from looting Ancient Cities.
+Echo Artifacts can be crafted from Tattered Fabrics, Echo Shards, and many other Miscellaneous items.
 # Artifacts
 There are 3 Artifacts which are part of this Artifact set. All of these artifacts have the [**Soul Gathering**](https://github.com/Nate105/Complementary-Series/wiki/Souls), and all except the Recovery Compass and the Echo Sword require [**Souls**](https://github.com/Nate105/Complementary-Series/wiki/Souls) to be used.
 - ![Echo Sword](https://github.com/user-attachments/assets/e6ab19f3-4d12-467b-9172-cb25555c050e) Echo Swords
