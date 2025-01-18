@@ -2,7 +2,7 @@ Echo Artifacts are a new set of Artifacts made from Echo Shards and Tattered Fab
 # Obtaining
 Echo Artifacts can be crafted from Tattered Fabrics, Echo Shards, and many other miscellaneous items.
 # Artifacts
-There are 3 Artifacts which are part of this Artifact set. All of these artifacts have the [**Soul Gathering**](https://github.com/Nate105/Complementary-Series/wiki/Souls), and all except the Recovery Compass and the Echo Sword require [**Souls**](https://github.com/Nate105/Complementary-Series/wiki/Souls) to be used.
+There are 6 Artifacts which are part of this Artifact set. All of these artifacts have the [**Soul Gathering**](https://github.com/Nate105/Complementary-Series/wiki/Souls), and all except the Recovery Compass and the Echo Sword require [**Souls**](https://github.com/Nate105/Complementary-Series/wiki/Souls) to be used.
 - ![Echo Sword](https://github.com/user-attachments/assets/e6ab19f3-4d12-467b-9172-cb25555c050e) Echo Swords
 - ![Bottles o' Vitality](https://github.com/user-attachments/assets/0d562596-77e3-40e2-ac9e-c0c847592bc1) Bottles o' Vitality
 - ![Warp Flares](https://github.com/user-attachments/assets/db0df558-cd78-4434-b861-26e4a09e7c08) Warp Flares
