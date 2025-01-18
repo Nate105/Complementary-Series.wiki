@@ -1,6 +1,6 @@
 Desert Temples now yield the following items from performing Archeology in them:
 ### Fragments
-- ![Electrum Ingot](https://github.com/user-attachments/assets/00712e32-7e66-4d8e-bac6-c3de0f486f33) Electrum Ingots
+- ![Electrum Scrap](https://github.com/user-attachments/assets/7d6271ce-dc57-4ac7-9cb4-8feb99fe0eaf) Electrum Scrap
 - ![Fulgurite Fragment](https://github.com/user-attachments/assets/65347e0a-14d1-458f-8db2-8dc713a3276b) Fulgurite Fragments
 - ![Leather Scrap](https://github.com/user-attachments/assets/10705507-1f42-43f9-9b57-068510b32cd7) Leather Scraps
 ### Sherds
