@@ -12,7 +12,7 @@ There are 6 Artifacts which are part of this Artifact set. All of these artifact
 ## Echo Swords
 Echo Swords are a weapon which allows the player to harvest souls at maximum efficiency.
 
-Echo Swords have 1536 Durability Points, +8 Attack Strength, and 20 Enchantability Points, the highest value in the game. Not only that, but Echo Swords are the only weapon item with the ability to harvest souls of slain entities. Souls are necessary to use almost all of the other artifacts.
+Echo Swords have 1536 Durability Points, +8 Attack Strength, and 20 Enchantability Points, one of the highest values in the game. Not only that, but Echo Swords are the only weapon item with the ability to harvest souls of slain entities. Souls are necessary to use almost all of the other artifacts.
 ## Bottles o' Vitality
 Bottles o' Vitality are items which allow the player to fully restore their health in exchange for souls.
 ### Usage
