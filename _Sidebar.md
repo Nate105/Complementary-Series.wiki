@@ -2,7 +2,7 @@
 - [Home](https://github.com/Nate105/Complementary-Series/wiki)
 ### [Antiquity](https://github.com/Nate105/Complementary-Series/wiki/Antiquity-%E2%80%90-Overview)
 <details>
-<summary> Pages </summary>
+<summary> Antiquity Wikis </summary>
 
 ### General
 - [Pottery Sherd Duplication](https://github.com/Nate105/Complementary-Series/wiki/Pottery-Sherd-Duplication)
