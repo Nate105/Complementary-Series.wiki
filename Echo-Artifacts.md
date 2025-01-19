@@ -3,12 +3,12 @@ Echo Artifacts are a new set of Artifacts made from Echo Shards and Tattered Fab
 Echo Artifacts can be crafted from Tattered Fabrics, Echo Shards, and many other miscellaneous items.
 # Artifacts
 There are 6 Artifacts which are part of this Artifact set. All of these artifacts have the [**Soul Gathering**](https://github.com/Nate105/Complementary-Series/wiki/Souls) attribute, and all except the Recovery Compass and the Echo Sword require [**Souls**](https://github.com/Nate105/Complementary-Series/wiki/Souls) to be used.
-- ![Echo Sword](https://github.com/user-attachments/assets/e6ab19f3-4d12-467b-9172-cb25555c050e) Echo Swords
-- ![Bottles o' Vitality](https://github.com/user-attachments/assets/0d562596-77e3-40e2-ac9e-c0c847592bc1) Bottles o' Vitality
-- ![Warp Flares](https://github.com/user-attachments/assets/db0df558-cd78-4434-b861-26e4a09e7c08) Warp Flares
-- ![Pouch o' Holding](https://github.com/user-attachments/assets/f553f5c3-ecd7-4629-b99b-91f0c8536757) Pouches o' Holding
-- ![Recovery Compass](https://github.com/user-attachments/assets/bcfeec6a-eaa8-4d42-b5e3-8fb27d21060c) Recovery Compasses
-- ![Echo Repository](https://github.com/user-attachments/assets/c5d51787-c75d-4968-9fde-0584e78b1a04) Echo Repositories
+- ![Echo Sword](https://github.com/user-attachments/assets/e6ab19f3-4d12-467b-9172-cb25555c050e)  [Echo Swords](#Echo-Swords)
+- ![Bottles o' Vitality](https://github.com/user-attachments/assets/0d562596-77e3-40e2-ac9e-c0c847592bc1) [Bottles o' Vitality](#Bottles-o-Vitality)
+- ![Warp Flares](https://github.com/user-attachments/assets/db0df558-cd78-4434-b861-26e4a09e7c08) [Warp Flares](#Warp-Flares)
+- ![Pouch o' Holding](https://github.com/user-attachments/assets/f553f5c3-ecd7-4629-b99b-91f0c8536757) [Pouches o' Holding](#Pouches-o-Holding)
+- ![Recovery Compass](https://github.com/user-attachments/assets/bcfeec6a-eaa8-4d42-b5e3-8fb27d21060c) [Recovery Compasses](#Recovery-Compasses)
+- ![Echo Repository](https://github.com/user-attachments/assets/c5d51787-c75d-4968-9fde-0584e78b1a04) [Echo Repositories](#Echo-Repositories)
 ## Echo Swords
 Echo Swords are a weapon which allows the player to harvest souls at maximum efficiency.
 ### Usage
@@ -40,7 +40,8 @@ Pouches o' Holding require two Echo Shards, five Tattered Fabrics, and a piece o
 ## Recovery Compasses
 Recovery Compasses are items part of the vanilla game that allow you to track your last death point. Although Recovery Compasses are part of the normal game, they've been added to the Echo Artifacts category and have been tweaked.
 ### Tweaks
-Firstly, Recovery Compasses now need one Echo Shard rather than eight to be crafted and instead need more Redstone Dust to be made. Secondly, Recovery Compasses no longer drop on death, regardless of whether a Pouch o' Holding is available or not.
+- Recovery Compasses now need one Echo Shard rather than eight to be crafted and instead need more Redstone Dust to be made. 
+- Recovery Compasses no longer drop on death, regardless of whether a Pouch o' Holding is available or not.
 ## Echo Repositories
 Echo Repositories are blocks which allow the player to store either Souls or Experience. The player can Interact to withdraw and Crouch + Interact to deposit. Interacting with the repository while it's empty switches its mode.
 ### Usage
