@@ -4,7 +4,6 @@
 <details open>
 <summary> View Wikis </summary>
 
-### General
 - [Pottery Sherd Duplication](https://github.com/Nate105/Complementary-Series/wiki/Pottery-Sherd-Duplication)
 ### Trail Ruins
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Trail-Ruins-Loot-Items)
