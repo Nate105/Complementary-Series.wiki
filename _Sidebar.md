@@ -1,6 +1,8 @@
 
 - [Home](https://github.com/Nate105/Complementary-Series/wiki)
-## [Antiquity](https://github.com/Nate105/Complementary-Series/wiki/Antiquity-%E2%80%90-Overview)
+### [Antiquity](https://github.com/Nate105/Complementary-Series/wiki/Antiquity-%E2%80%90-Overview)
+<details>
+<summary> Pages </summary>
 
 ### General
 - [Pottery Sherd Duplication](https://github.com/Nate105/Complementary-Series/wiki/Pottery-Sherd-Duplication)
@@ -21,3 +23,5 @@
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Ancient-City-Loot-Items)
 - [Echo Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Echo-Artifacts)
   - [Souls](https://github.com/Nate105/Complementary-Series/wiki/Souls)
+
+</details>
