@@ -1,3 +1,0 @@
-In the rare scenario that you have more Trail Ruins fragments than you can hold, you may find the following information useful.
-### Platinum Storage
-Nine ![Platinum Chunk](https://github.com/user-attachments/assets/2be83009-d290-440c-a993-1fd88afc4294) **Platinum Chunks** can be crafted together to make ![Block of Platinum](https://github.com/user-attachments/assets/d8d0141e-39c9-43c6-8d59-95799e749dc3) ![Cracked Block of Platinum](https://github.com/user-attachments/assets/4de05c76-6e1f-4769-9613-c3168193f622) **Blocks of Platinum**. These blocks also have the [**Breaking Point**](https://github.com/Nate105/Complementary-Series/wiki/Breaking-Point) attribute.
