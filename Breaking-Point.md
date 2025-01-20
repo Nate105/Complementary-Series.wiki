@@ -5,4 +5,4 @@ Upon reaching 1/4 of their Durability, Platinum Tools will change into a "breaki
 ### Armor
 Upon the player reaching 1/5 of their Health, they will be **granted Strength**, the level depending on how many armor pieces they have. 1-2 Armor Pieces grant Strength I, while 3-4 grant Strength II.
 ### Blocks
-Upon the blocks destruction, the block will instead drop a Cracked form which is _1.5x as tough_ as the normal form.
+Upon the block's destruction, the block will instead drop a Cracked form which is _1.5x as tough_ as the normal form.
