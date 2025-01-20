@@ -17,6 +17,9 @@
 ### Ruined Forts
 - [Overview](https://github.com/Nate105/Complementary-Series/wiki/Ruined-Fort-Overview)
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Ruined-Fort-Loot-Items)
+- [Platinum Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Platinum-Artifacts)
+  - [Breaking Point](https://github.com/Nate105/Complementary-Series/wiki/Breaking-Point)
+- [Miscellaneous Items](https://github.com/Nate105/Complementary-Series/wiki/Ruined-Fort-Miscellaneous-Items)
 ### Desert Temples
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Desert-Temple-Loot-Items)
 - [Charged Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Charged-Artifacts)
