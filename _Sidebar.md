@@ -1,8 +1,12 @@
 
 - [Home](https://github.com/Nate105/Complementary-Series/wiki)
-### [Antiquity](https://github.com/Nate105/Complementary-Series/wiki/Antiquity-%E2%80%90-Overview)
+
 <details open>
-<summary> View Wikis </summary>
+<summary> 
+
+### [Antiquity](https://github.com/Nate105/Complementary-Series/wiki/Antiquity-%E2%80%90-Overview)
+
+</summary>
 
 - [Pottery Sherd Duplication](https://github.com/Nate105/Complementary-Series/wiki/Pottery-Sherd-Duplication)
 ### Trail Ruins
