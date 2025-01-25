@@ -1,6 +1,6 @@
-Charged Artifacts are a new set of Artifacts made from Electrum Ingots, Fulgurite Fragments, and Ancient Adhesive. Their main theme is lightning.
+Charged Artifacts are a new set of Artifacts made from Electrum Ingots, Charged Cores, and Ancient Adhesive. Their main theme is lightning.
 # Obtaining
-Charged Artifacts can be crafted from Electrum Ingots, Blocks of Fulgurite, and Ancient Adhesive.
+Charged Artifacts can be crafted from Electrum Ingots, Charged Cores, and Ancient Adhesive.
 # Artifacts
 There are 3 Artifacts which are part of this Artifact set. All of these artifacts have the [**Chargeability**](https://github.com/Nate105/Complementary-Series/wiki/Chargeability) attribute except for the Charger.
 - ![Charger](https://github.com/user-attachments/assets/5ccd9ecb-be0c-4938-a991-fbcb06d69dfd) [Charger](#Chargers)
@@ -10,8 +10,6 @@ There are 3 Artifacts which are part of this Artifact set. All of these artifact
 The Charger is a block which is used to restore Charged Artifacts' durability. 
 
 To set up a charger, one must place a Lightning Rod on top of the Charger. When Thunderstorms come around, any Lightning Bolts which strike the Charger's lightning rod will give it 1 level of charge. Each level of charge can be used to fully restore any Charged Artifacts' durability. 
-> [!NOTE] 
-> You *can* use artificial Lightning from a Charged Ring to charge a Charger, but the method requires some calculations and may instead take down the Lightning Rod.
 
 As a secondary use, destroying a Charger with any level of charge will cause it to release an explosion. Each level of charge is worth two levels of explosion power. This means a fully charged Charger will cause an explosion with a power of 6, almost two times that of a Block of TNT. Keep in mind that Chargers do not chain-explode, unlike TNTs.
 
@@ -19,7 +17,7 @@ If you want to save up Charge, it may be useful to know that charge can travel t
 ## Charged Rings
 Charged Rings are items which can be used to summon an explosive Lightning Bolt in whichever direction the player looks.
 
-Charged Rings have a 25-block radius for summoning Lightning, and can use blocks or entities as targets. The player's target will be indicated by Spark particles around it, and using the ring will call down an explosive Lightning Bolt. The explosion has a power of 2.5, and causes heavy damage to targeted entities and the surrounding area. Charged Rings have 50 durability points.
+Charged Rings have a 35-block radius for summoning Lightning, and can use blocks or entities as targets. The player's target will be indicated by Spark particles around it, and using the ring will call down an explosive Lightning Bolt. The explosion has a power of 2.5, and causes heavy damage to targeted entities and the surrounding area. Charged Rings have 50 durability points.
 ## Charged Pendants
 Charged Pendants are items which can be used to force a 10-minute Thunderstorm. 
 
