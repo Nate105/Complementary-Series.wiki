@@ -24,7 +24,7 @@
 - [Electrum Refining](https://github.com/Nate105/Complementary-Series/wiki/Electrum-Refining)
 - [Fulgurite Farming](https://github.com/Nate105/Complementary-Series/wiki/Fulgurite-Farming)
 ### Desert Temples
-- [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Desert-Temple-Loot-Items)
+- [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Desert-Region-Loot-Items)
 ## Deep Region Archeology
 - [Echo Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Echo-Artifacts)
   - [Souls](https://github.com/Nate105/Complementary-Series/wiki/Souls)
