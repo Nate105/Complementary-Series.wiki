@@ -27,7 +27,8 @@
 - [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Desert-Temple-Loot-Items)
 ## Ocean Region Archeology
 ### Warm Ocean Ruins
-- [The Sniffer](https://github.com/Nate105/Complementary-Series/wiki/The-Sniffer)
+- [Loot Items](https://github.com/Nate105/Complementary-Series/wiki/Sniffers)
+- [Sniffers](https://github.com/Nate105/Complementary-Series/wiki/Sniffers)
 ## Deep Region Archeology
 - [Echo Artifacts](https://github.com/Nate105/Complementary-Series/wiki/Echo-Artifacts)
   - [Souls](https://github.com/Nate105/Complementary-Series/wiki/Souls)
