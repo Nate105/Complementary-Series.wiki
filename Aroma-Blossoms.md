@@ -1,4 +1,4 @@
-**Aroma Blossoms** are a new Sniffer Plant introduced by Antiquity. They release a fragrance which has the ability to **heal entities** in a radius.
+**Aroma Blossoms** are a new Sniffer Plant introduced by Antiquity. They're an aromatic plant which release a healing fragrance.
 
 # Obtaining
 ![Aroma Blossom Seeds](https://github.com/user-attachments/assets/ff0012c6-46d2-4bde-875b-fa9593e05a8f) **Aroma Blossoms Seeds** can be dug up by sniffers. They have a 16.67% chance to be retrieved, like all other Sniffer Seeds.
