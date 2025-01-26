@@ -1,6 +1,6 @@
 **Blastscale Blossoms** are a new Sniffer Plant introduced by Antiquity. They're a parasitic plant which has explosive effects when eaten.
 # Obtaining
-![Blastscale Blossom](https://github.com/user-attachments/assets/e817e88b-79b5-4988-bcf8-4e6f91f8402f) **Blastscale Blossoms** can be dug up by sniffers. They have a 16.67% chance to be retrieved, like all other Sniffer Seeds.
+![Blastscale Blossom](https://github.com/user-attachments/assets/e817e88b-79b5-4988-bcf8-4e6f91f8402f) **Blastscale Blossoms** can be dug up by Sniffers. They have a 16.67% chance to be retrieved, like all other Sniffer Seeds.
 
 Upon obtaining the seed, the player can plant the seed on a Cactus to let it grow. Blastscale Blossoms grow based off a Random Tick, and therefore have no defined growing time. Their growth may be accelerated through the use of Bone Meal. Upon harvesting a fully matured Blastscale Blossoms, the cactus which the blossom grew off of will burst and be converted in ![Blastscale Fruit](https://github.com/user-attachments/assets/af37abeb-a66e-4894-ac87-543178f848dc) **Blastscale Fruits**. Hence, the player needs plenty of cacti to be able to effectively farm these plants.
 # Usage
