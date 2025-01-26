@@ -1,7 +1,7 @@
 **Aroma Blossoms** are a new Sniffer Plant introduced by Antiquity. They're an aromatic plant which release a healing fragrance.
 
 # Obtaining
-![Aroma Blossom Seeds](https://github.com/user-attachments/assets/ff0012c6-46d2-4bde-875b-fa9593e05a8f) **Aroma Blossoms Seeds** can be dug up by sniffers. They have a 16.67% chance to be retrieved, like all other Sniffer Seeds.
+![Aroma Blossom Seeds](https://github.com/user-attachments/assets/ff0012c6-46d2-4bde-875b-fa9593e05a8f) **Aroma Blossoms Seeds** can be dug up by Sniffers. They have a 16.67% chance to be retrieved, like all other Sniffer Seeds.
 
 Upon obtaining the seed, the player can plant the seed on Farmland to let it grow. Aroma Blossoms grow based off a Random Tick, and therefore have no defined growing time. Their growth may be accelerated through the use of Bone Meal.
 # Usage
