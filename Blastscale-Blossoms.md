@@ -1,0 +1,1 @@
+**Blastscale Blossoms** are a new Sniffer Plant introduced by Antiquity. They're a parasitic plant which has explosive effects when eaten.
